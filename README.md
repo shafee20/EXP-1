@@ -59,7 +59,8 @@ a.   KVL:
 b.  KCL:
 <img width="957" height="465" alt="Screenshot 2026-10-10 173456" src="https://github.com/user-attachments/assets/eea44f1f-6810-4bc3-9d3b-9361c12f346e" />
 
- ![Uploading WhatsApp Image 2026-12-05 at 11.09.17 AM.jpeg…]()
+<img width="1600" height="1304" alt="WhatsApp Image 2026-12-05 at 11 09 17 AM" src="https://github.com/user-attachments/assets/1c4740f6-c5f1-4822-83d2-91538d9bfabe" />
+
 
 
 Calculation:
