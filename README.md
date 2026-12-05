@@ -53,13 +53,14 @@ CIRCUIT DIAGRAM:
 a.   KVL:
 <img width="833" height="521" alt="Screenshot 2026-10-10 173704" src="https://github.com/user-attachments/assets/e055eb9d-7111-477b-b6fb-f652fc10d6fd" />
 
- 
+ <img width="1600" height="1218" alt="WhatsApp Image 2026-12-05 at 11 09 18 AM" src="https://github.com/user-attachments/assets/687348b4-78ab-4971-a347-88ba5b8193fd" />
 
 
 b.  KCL:
 <img width="957" height="465" alt="Screenshot 2026-10-10 173456" src="https://github.com/user-attachments/assets/eea44f1f-6810-4bc3-9d3b-9361c12f346e" />
 
- 
+ ![Uploading WhatsApp Image 2026-12-05 at 11.09.17 AM.jpeg…]()
+
 
 Calculation:
 
